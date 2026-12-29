@@ -1035,7 +1035,7 @@ body { background: #050a0e; }
 
 /* Startup: the look of StarScale inside the frame of the portfolio. */
 .startup-section { padding-block: 70px; }
-.startup-card { display: grid; grid-template-columns: 170px minmax(0, 1fr) 360px; gap: 44px; align-items: center; padding: 0 0 0 40px; min-height: 270px; overflow: hidden; border: 1px solid var(--line); background: #050a13; color: #f3f1eb; transition: border-color .25s ease; }
+.startup-card { display: grid; grid-template-columns: 170px minmax(0, 1fr) 320px; gap: 44px; align-items: center; padding: 0 40px; min-height: 270px; overflow: hidden; border: 1px solid var(--line); background: #050a13; color: #f3f1eb; transition: border-color .25s ease; }
 .startup-card:hover, .startup-card:focus-visible { border-color: #2047fd; }
 .startup-mark { width: 170px; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
 .startup-card:hover .startup-mark { transform: translate(5px, -5px); }
@@ -1044,7 +1044,7 @@ body { background: #050a0e; }
 .startup-copy h2 em { display: block; color: #71b9ff; font: italic 400 1.62em/.95 "Instrument Serif", serif; letter-spacing: -.03em; }
 .startup-copy p:not(.section-index) { max-width: 46ch; margin: 0; color: #a9b6cc; line-height: 1.6; }
 .startup-link { display: inline-block; margin-top: 20px; color: #71b9ff; font: 500 13px/1 var(--mono); }
-.startup-field { align-self: stretch; width: 100%; height: 100%; min-height: 270px; }
+.startup-field { display: block; width: 100%; height: auto; }
 .startup-beam { animation: startup-beam 9s ease-in-out infinite alternate; }
 .about-copy p a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
 @keyframes startup-beam { from { transform: translate(-14px, 9px); } to { transform: translate(14px, -9px); } }
