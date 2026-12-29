@@ -1032,3 +1032,22 @@ body { background: #050a0e; }
   .project-enter { opacity: 1; transform: none; transition: none !important; }
   .chart-bar { width: var(--bar-width); transition: none !important; }
 }
+
+/* Startup: the look of StarScale inside the frame of the portfolio. */
+.startup-section { padding-block: 70px; }
+.startup-card { display: grid; grid-template-columns: 170px minmax(0, 1fr) 360px; gap: 44px; align-items: center; padding: 0 0 0 40px; min-height: 270px; overflow: hidden; border: 1px solid var(--line); background: #050a13; color: #f3f1eb; transition: border-color .25s ease; }
+.startup-card:hover, .startup-card:focus-visible { border-color: #2047fd; }
+.startup-mark { width: 170px; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.startup-card:hover .startup-mark { transform: translate(5px, -5px); }
+.startup-copy { padding-block: 34px; }
+.startup-copy h2 { margin: 12px 0 14px; color: #f3f1eb; font: 700 clamp(30px, 3.4vw, 44px)/1 var(--sans); letter-spacing: -.045em; }
+.startup-copy h2 em { display: block; color: #71b9ff; font: italic 400 1.62em/.95 "Instrument Serif", serif; letter-spacing: -.03em; }
+.startup-copy p:not(.section-index) { max-width: 46ch; margin: 0; color: #a9b6cc; line-height: 1.6; }
+.startup-link { display: inline-block; margin-top: 20px; color: #71b9ff; font: 500 13px/1 var(--mono); }
+.startup-field { align-self: stretch; width: 100%; height: 100%; min-height: 270px; }
+.startup-beam { animation: startup-beam 9s ease-in-out infinite alternate; }
+.about-copy p a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
+@keyframes startup-beam { from { transform: translate(-14px, 9px); } to { transform: translate(14px, -9px); } }
+@media (max-width: 1100px) { .startup-card { grid-template-columns: 130px minmax(0, 1fr); padding-right: 32px; } .startup-mark { width: 130px; } .startup-field { display: none; } }
+@media (max-width: 680px) { .startup-section { padding-block: 40px; } .startup-card { grid-template-columns: 1fr; gap: 0; padding: 28px 24px; } .startup-mark { width: 84px; } .startup-copy { padding-block: 20px 0; } }
+@media (prefers-reduced-motion: reduce) { .startup-beam { animation: none; } .startup-mark { transition: none; } }

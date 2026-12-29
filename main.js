@@ -642,7 +642,7 @@ const sectionObserver = new IntersectionObserver(entries => {
     navigationLinks.forEach(link => link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`));
   });
 }, { rootMargin: "-30% 0px -60%", threshold: 0 });
-document.querySelectorAll("#work, #stack, #stats, #about, #contact").forEach(section => sectionObserver.observe(section));
+document.querySelectorAll("#work, #stack, #startup, #stats, #about, #contact").forEach(section => sectionObserver.observe(section));
 
 // Command palette.
 const commandDialog = document.querySelector("#command-dialog");

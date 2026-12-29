@@ -25,9 +25,9 @@
   <title>Zibrian Cadinot (Zibgame) — Cybersecurity Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css?v=20261024-1">
+  <link rel="stylesheet" href="style.css?v=20261229-1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -40,7 +40,8 @@
         "url": "https://zibgame.github.io/",
         "image": "https://zibgame.github.io/icon.png",
         "description": "Cybersecurity student and C/C++ developer at 42 Le Havre, focused on Windows internals, low-level systems and responsible security research.",
-        "jobTitle": "Cybersecurity student and systems developer",
+        "jobTitle": "Cybersecurity student, systems developer and founder of StarScale",
+        "worksFor": { "@id": "https://starscale.app/#organization" },
         "affiliation": {
           "@type": "EducationalOrganization",
           "name": "42 Le Havre",
@@ -61,6 +62,14 @@
           "Reverse engineering",
           "Systems programming"
         ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://starscale.app/#organization",
+        "name": "StarScale",
+        "url": "https://starscale.app/",
+        "description": "The workspace for independent Etsy sellers: AI listing photos, listings, orders, automation and profit.",
+        "founder": { "@id": "https://zibgame.github.io/#person" }
       },
       {
         "@type": "WebSite",
@@ -86,7 +95,7 @@
           "@id": "https://zibgame.github.io/#person"
         },
         "dateCreated": "2025-08-20",
-        "dateModified": "2026-10-25"
+        "dateModified": "2026-12-29"
       }
     ]
   }
@@ -117,6 +126,7 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#work">Projects <sup data-stat="selected">35</sup></a>
       <a href="#stack">Stack</a>
+      <a href="#startup">Startup</a>
       <a href="#stats">Stats</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
@@ -209,6 +219,27 @@
       </div>
     </section>
 
+    <section class="section-shell startup-section reveal" id="startup" aria-labelledby="startup-title">
+      <a class="startup-card" href="https://starscale.app" target="_blank" rel="noopener">
+        <svg class="startup-mark" viewBox="20 36 368 368" aria-hidden="true"><defs><linearGradient id="ss-mark" gradientUnits="userSpaceOnUse" x1="87" y1="351" x2="320" y2="84"><stop stop-color="#142CB3"/><stop offset=".44" stop-color="#2047FD"/><stop offset=".72" stop-color="#3064FF"/><stop offset="1" stop-color="#71B9FF"/></linearGradient></defs><path d="M348 55 L213 171 C205 178 194 179 183 174 L100 124 L154 208 C160 218 160 229 153 240 L60 384 L194 274 C205 265 216 264 229 271 L318 324 L257 234 C250 225 250 215 256 205 Z" fill="url(#ss-mark)"/></svg>
+        <div class="startup-copy">
+          <p class="section-index">STARTUP</p>
+          <h2 id="startup-title">Founder of <em>StarScale.</em></h2>
+          <p>The workspace for independent Etsy sellers: AI listing photos, full listings, orders, automation and real profit in one place.</p>
+          <span class="startup-link">Open starscale.app <span aria-hidden="true">↗</span></span>
+        </div>
+        <svg class="startup-field" viewBox="558 44 200 150" aria-hidden="true"><defs>
+<linearGradient id="ss-field" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1230C4"/><stop offset=".45" stop-color="#2047FD"/><stop offset="1" stop-color="#1A38DA"/></linearGradient>
+
+<filter id="ss-soft" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+<filter id="ss-core" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="ss-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="12"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0" intercept=".34"/></feComponentTransfer></filter>
+</defs><clipPath id="ss-field-shape"><path d="M558 44H708V94H758V194H608V144H558Z"/></clipPath><g clip-path="url(#ss-field-shape)"><path d="M558 44H708V94H758V194H608V144H558Z" fill="url(#ss-field)"/>
+    <g class="startup-beam" fill="none"><path d="M538 197 C628 179 668 119 778 29" stroke="#71B9FF" stroke-width="45" opacity=".6" filter="url(#ss-soft)"/><path d="M538 197 C628 179 668 119 778 29" stroke="#A5D6FF" stroke-width="8" opacity=".85" filter="url(#ss-core)"/><path d="M538 107 C598 74 618 36.5 668 14" stroke="#0F2AAE" stroke-width="45" opacity=".7" filter="url(#ss-soft)"/></g>
+    <path d="M558 44H708V94H758V194H608V144H558Z" filter="url(#ss-grain)" style="mix-blend-mode:soft-light"/><path d="M608 44V194M658 44V194M708 44V194M558 94H758M558 144H758" stroke="#F3F1EB" stroke-opacity=".28" stroke-width=".8" fill="none"/></g></svg>
+      </a>
+    </section>
+
     <section class="section-shell stats-section reveal" id="stats" aria-labelledby="stats-title">
       <div class="section-heading">
         <div><p class="section-index">02 / GITHUB TELEMETRY</p><h2 id="stats-title">The activity behind the work.</h2></div>
@@ -260,7 +291,7 @@
     <section class="section-shell about-section reveal" id="about" aria-labelledby="about-title">
       <div class="about-title-wrap"><p class="section-index">04 / PROFILE</p><h2 id="about-title">Curiosity with a method.</h2></div>
       <div class="about-copy">
-        <p>I’m Zibrian Cadinot, a developer and cybersecurity student at 42 Le Havre. I publish my projects and security research under the pseudonym <strong>Zibgame</strong>. I learn by building: reducing complex systems to small experiments, observing what really happens, then turning that knowledge into focused tools.</p>
+        <p>I’m Zibrian Cadinot, a developer and cybersecurity student at 42 Le Havre. I publish my projects and security research under the pseudonym <strong>Zibgame</strong>. I learn by building: reducing complex systems to small experiments, observing what really happens, then turning that knowledge into focused tools. I am also the founder of <a href="https://starscale.app" target="_blank" rel="noopener">StarScale</a>, a workspace for independent Etsy sellers.</p>
         <p>The portfolio is intentionally broad. School projects built my foundations in Unix, concurrency and networking; personal work pushes further into security research, Windows internals, automation and developer experience.</p>
         <div class="principles">
           <div><span>01</span><b>Understand before abstracting.</b></div>
@@ -336,7 +367,7 @@
   </dialog>
 
   <script src="vim-nav.js?v=20260826-1"></script>
-  <script src="main.js?v=20261024-1"></script>
+  <script src="main.js?v=20261229-1"></script>
   <script src="audio-player.js?v=20260826-2"></script>
 </body>
 </html>
